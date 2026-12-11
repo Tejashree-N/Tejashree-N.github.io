@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tejashree Nyaynirgune – AI/ML Engineer</title>
+<meta name="claude:search" content="Personal portfolio of Tejashree Nyaynirgune, an AI/ML engineer in Mumbai specialising in computer vision. Visitors browse her projects (face recognition, PPE detection, customer tracking, age detection), work experience, skills and contact links. Looks like a light developer portfolio with detection-style bounding boxes in the hero.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#eef1f4;--panel:#fff;--ink:#14212b;--mute:#566574;--line:#cfd7de;--c1:#0f8b8d;--c2:#c27a00;--c3:#c2185b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16212b;--panel:#1d2b37;--ink:#e8eef3;--mute:#9db0c0;--line:#33465a;--c1:#38c6c8;--c2:#f0b43c;--c3:#ff6f9f}}
+:root[data-theme="dark"]{--bg:#16212b;--panel:#1d2b37;--ink:#e8eef3;--mute:#9db0c0;--line:#33465a;--c1:#38c6c8;--c2:#f0b43c;--c3:#ff6f9f}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--c1);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{display:flex;gap:22px;padding:22px 0;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:36px 0 70px}
+.hero h1{font-size:clamp(40px,7vw,70px);font-weight:700;letter-spacing:-.02em}
+.hero p{color:var(--mute);max-width:46ch;margin:18px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:11px 20px;border-radius:6px;border:1.5px solid var(--ink);text-decoration:none;font-weight:500;font-size:16px}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.frame{position:relative;aspect-ratio:4/3.4;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.frame:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 23px,var(--line) 23px 24px),repeating-linear-gradient(90deg,transparent 0 23px,var(--line) 23px 24px);opacity:.45}
+.box{position:absolute;border:2px solid var(--col);border-radius:2px;opacity:0;animation:pop .5s ease forwards;animation-delay:var(--d)}
+.box span{position:absolute;left:-2px;top:-24px;background:var(--col);color:#fff;font-size:12px;padding:1px 7px;white-space:nowrap;border-radius:2px;font-weight:500}
+@keyframes pop{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section>h2{font-size:34px;margin-bottom:26px}
+.projects{display:grid;grid-template-columns:300px 1fr;gap:26px}
+.plist{display:flex;flex-direction:column;gap:6px}
+.plist button{text-align:left;font:inherit;font-weight:500;padding:12px 14px;background:transparent;color:var(--ink);border:1px solid var(--line);border-left:5px solid var(--col);border-radius:4px;cursor:pointer}
+.plist button[aria-pressed=true]{background:var(--panel);border-color:var(--ink);border-left-color:var(--col)}
+.pdetail{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:26px}
+.pdetail h3{font-size:26px;margin-bottom:4px}
+.tag{color:var(--mute);font-size:15px;margin:0 0 14px}
+.meter{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin:6px 0 4px}
+.meter i{display:block;height:100%;background:var(--col);transition:width .5s}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{border:1px solid var(--line);border-radius:20px;padding:2px 12px;font-size:14px}
+.job{display:grid;grid-template-columns:200px 1fr;gap:20px;margin-bottom:30px}
+.job h3{font-size:21px}.job .when{color:var(--mute);font-size:15px}
+.job ul{margin:8px 0 0;padding-left:20px}.job li{margin-bottom:6px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.skills h3{font-size:19px;margin-bottom:8px}.skills p{margin:0;color:var(--mute)}
+.contact a{display:inline-block;margin:0 22px 8px 0;font-size:20px;font-family:"Bricolage Grotesque",sans-serif}
+footer{padding:30px 0 50px;color:var(--mute);font-size:14px}
+@media (max-width:760px){.hero,.projects,.job{grid-template-columns:1fr}.hero{padding-top:10px}}
+@media (prefers-reduced-motion:reduce){.box{animation:none;opacity:1}.meter i{transition:none}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.js"></script>
+<script>
+const {useState}=React;const html=htm.bind(React.createElement);
+const projects=[
+{n:"Face Recognition & Attendance",col:"var(--c1)",acc:99,lab:"recognition accuracy (approx.)",tag:"Employee recognition and visitor monitoring on live RTSP streams",
+ d:"Built independently end to end: recognises employees, tracks visitors and logs attendance from live camera feeds, using GPU processing for real-time speed.",t:["InsightFace","YOLOv8","RTSP","GPU"]},
+{n:"PPE Detection",col:"var(--c2)",acc:90,lab:"detection accuracy (approx.)",tag:"Safety compliance for manufacturing floors",
+ d:"Detects helmets, boots, safety vests and gloves on GPU and sends automated alerts when someone is out of compliance.",t:["YOLOv8","OpenCV","GPU","Alerts"]},
+{n:"Customer Trail Tracking",col:"var(--c3)",acc:80,lab:"tracking accuracy, image-based evaluation (approx.)",tag:"Retail customer movement across stores",
+ d:"Tracks customer paths with YOLOv8 and DeepSORT, deployed across stores. Includes load balancing across many camera streams.",t:["YOLOv8","DeepSORT","Load balancing"]},
+{n:"Age Detection",col:"var(--c1)",acc:60,lab:"estimation accuracy (approx.)",tag:"Real-time age estimation",
+ d:"A real-time age estimation system built during my internship, later extended into child and eye detection.",t:["YOLOv8","OpenCV","MediaPipe"]},
+{n:"Footfall Analytics",col:"var(--c2)",acc:null,tag:"Age, gender and group analysis from CCTV",
+ d:"Contributed to a platform that analyses live CCTV feeds for age, gender and group patterns in stores.",t:["YOLOv8","OpenCV","Django"]},
+{n:"QR Scanner & DVR Monitoring",col:"var(--c3)",acc:null,tag:"Django QR server and desktop camera tool",
+ d:"A Django QR detection server with MySQL for real-time recognition and logging, plus a Python desktop tool for centralised camera monitoring.",t:["Django","MySQL","Python"]}];
+const skills=[["Computer vision","YOLOv8, OpenCV, InsightFace, DeepSORT, MediaPipe, object detection, face recognition, tracking, RTSP/CCTV"],
+["AI/ML and GenAI","Model training and fine-tuning, dataset preparation, deployment, GPU setup, OpenAI API, LLM integration, RAG"],
+["Backend","Django, FastAPI, REST APIs, React, Spring Boot"],
+["Languages","Python, SQL, Java, JavaScript"],
+["Data and tools","MySQL, PostgreSQL, Redis, SQLite, Docker, Git, Postman"]];
+function Boxes(){const b=[["person 0.99","var(--c1)","12%","22%","30%","62%","0.3s"],["helmet 0.90","var(--c2)","16%","10%","20%","20%","0.9s"],["vest 0.88","var(--c3)","50%","30%","25%","32%","1.4s"],["person 0.97","var(--c1)","58%","18%","28%","66%","1.9s"]];
+return html`<div class="frame" role="img" aria-label="Illustration of object detection boxes with confidence scores">${b.map(x=>html`<div class="box" style=${{"--col":x[1],"--d":x[6],left:x[2],top:x[3],width:x[4],height:x[5]}}><span>${x[0]}</span></div>`)}</div>`}
+function Projects(){const[i,setI]=useState(0);const p=projects[i];
+return html`<div class="projects"><div class="plist">${projects.map((q,k)=>html`<button style=${{"--col":q.col}} aria-pressed=${k===i} onClick=${()=>setI(k)}>${q.n}</button>`)}</div>
+<div class="pdetail" style=${{"--col":p.col}} aria-live="polite"><h3>${p.n}</h3><p class="tag">${p.tag}</p><p>${p.d}</p>
+${p.acc&&html`<div><div class="meter"><i style=${{width:p.acc+"%"}}></i></div><small>${p.acc}% ${p.lab}</small></div>`}
+<div class="chips">${p.t.map(t=>html`<span class="chip">${t}</span>`)}</div></div></div>`}
+function App(){return html`<div class="wrap">
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header class="hero"><div><h1>Tejashree Nyaynirgune</h1>
+<p>AI/ML engineer in Mumbai who builds computer vision and video analytics systems for retail and manufacturing: face recognition, PPE detection and people tracking on live camera streams.</p>
+<div class="btns"><a class="btn fill" href="#projects">See my projects</a><a class="btn" href="mailto:tejashreenyaynirgune@gmail.com">Email me</a></div></div><${Boxes}/></header>
+<section id="projects"><h2>Projects</h2><${Projects}/></section>
+<section id="experience"><h2>Experience</h2>
+<div class="job"><div><h3>Aurify Systems</h3><div class="when">Jul 2025 – Oct 2026</div></div><div><strong>Software Developer, Computer Vision & AI</strong><ul>
+<li>Developed and deployed video analytics solutions for retail and manufacturing clients.</li>
+<li>Trained, fine-tuned and evaluated models for PPE, face recognition, age detection and tracking, including dataset preparation.</li>
+<li>Configured GPU inference and load balancing across multiple camera streams.</li>
+<li>Integrated OpenAI LLMs with RAG, built AI-based image comparison, and worked in Docker environments.</li>
+<li>Worked with clients on requirements, deployments and issue resolution.</li></ul></div></div>
+<div class="job"><div><h3>Aurify Systems</h3><div class="when">Jan 2025 – Jul 2025</div></div><div><strong>Software Development Intern</strong><ul>
+<li>Built age, child and eye detection systems with YOLOv8, OpenCV and MediaPipe.</li>
+<li>Developed a Django QR detection server with MySQL for real-time recognition and logging.</li></ul></div></div>
+<div class="job"><div><h3>Education</h3></div><div><strong>MCA</strong>, 2023–2025, CGPA 7.15<br/><strong>BSc Computer Science</strong>, 2019–2022, CGPA 7.45<br/><span class="when">Certifications: Python for Data Science and Programming with Java (NPTEL)</span></div></div></section>
+<section id="skills"><h2>Skills</h2><div class="skills">${skills.map(s=>html`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`)}</div></section>
+<section id="contact" class="contact"><h2>Get in touch</h2>
+<a href="mailto:tejashreenyaynirgune@gmail.com">Email</a><a href="https://linkedin.com/in/tejashree-nyaynirgune" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Tejashree-N" target="_blank" rel="noopener">GitHub</a></section>
+<footer>© Tejashree Nyaynirgune</footer></div>`}
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App}/>`);
+</script>
+</body>
+</html>
